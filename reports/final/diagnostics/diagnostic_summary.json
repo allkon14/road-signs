@@ -1,0 +1,16 @@
+{
+  "confidence_from_validation": 0.6656656656656657,
+  "matching_iou": 0.5,
+  "operating_metrics_matching": "one-to-one class-aware greedy IoU; AP remains official Ultralytics AP",
+  "confusion_matching": "class-agnostic greedy IoU, row=GT, column=prediction, last=background",
+  "errors_available": 185,
+  "review_examples": 20,
+  "categories": {
+    "missed_other": 52,
+    "missed_small": 119,
+    "false_positive_or_missing_GT": 12,
+    "class_confusion": 2
+  },
+  "macro_precision_at_val_conf": 0.9254454454454455,
+  "macro_recall_at_val_conf": 0.5511357060185185
+}

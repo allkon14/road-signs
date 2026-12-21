@@ -1,0 +1,19 @@
+{
+  "run_id": "ladder_4_cosine_lr",
+  "classes": [
+    "pedestrian_crossing",
+    "priority_road",
+    "give_way",
+    "speed_limit"
+  ],
+  "pytorch_imgsz": 1024,
+  "onnx_export_imgsz": 640,
+  "confidence_from_val": 0.6656656656656657,
+  "nms_iou": 0.7,
+  "dataset_fingerprint": "0044ff59317e20b1bac456c711b9a42cce1dd5c7a5ab3cff75f716e78556f32b",
+  "best_pt_sha256": "a314d45e2dce0f8bb387eb641ea504cd2b0fddf64199bdf2589e6a7b17c5bf25",
+  "onnx_sha256": "864791476399c503ee13a835900c2fdabe046d824321d13a28ae0fa54d502931",
+  "test_mAP50": 0.6625924518684607,
+  "test_mAP50_95": 0.4588283374790265,
+  "onnx_AP_equivalence_measured": false
+}

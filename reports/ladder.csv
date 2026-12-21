@@ -1,0 +1,5 @@
+step,change,reference,candidate,val_mAP50_95,gain,noise_threshold,accepted,seeds_in_candidate
+1,"{""imgsz"": 1024}",baseline_s42,ladder_1_resolution,0.6128372988530526,0.019311233635862624,0.011692595724690502,True,1
+2,"{""model"": ""yolo11s""}",ladder_1_resolution,ladder_2_model_size,0.6049134676968808,-0.00792383115617179,0.011692595724690502,False,1
+3,"{""degrees"": 5.0}",ladder_1_resolution,ladder_3_rotation,0.5904045355643113,-0.02243276328874133,0.011692595724690502,False,1
+4,"{""cos_lr"": true}",ladder_1_resolution,ladder_4_cosine_lr,0.6438256269196689,0.030988328066616333,0.011692595724690502,True,1

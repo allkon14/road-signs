@@ -1,0 +1,32 @@
+{
+  "images": 615,
+  "objects": 1254,
+  "human_images": 341,
+  "images_per_split": {
+    "train": 434,
+    "test": 118,
+    "val": 63
+  },
+  "objects_per_class": {
+    "pedestrian_crossing": 680,
+    "priority_road": 207,
+    "give_way": 174,
+    "speed_limit": 193
+  },
+  "negative_fraction": 0.16585365853658537,
+  "issues": [],
+  "warnings": [
+    "Для baseline разрешено отклонение: Баланс объектов не соответствует пределу 3:1.",
+    "Для baseline разрешено отклонение: Отрицательных 16.6%; нужно 10–15%.",
+    "В val менее 20 объектов некоторых классов; AP может быть нестабилен (для A2 это рекомендация).",
+    "В test менее 20 объектов некоторых классов; AP может быть нестабилен (для A2 это рекомендация)."
+  ],
+  "reviewed_distinct_pairs": 0,
+  "assignment_balance_issues": [
+    "Баланс объектов не соответствует пределу 3:1.",
+    "Отрицательных 16.6%; нужно 10–15%."
+  ],
+  "allow_balance_warnings": true,
+  "fingerprint": "0044ff59317e20b1bac456c711b9a42cce1dd5c7a5ab3cff75f716e78556f32b",
+  "imgsz_for_statistics": 640
+}

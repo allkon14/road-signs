@@ -1,0 +1,10 @@
+# Tested workflow API; Kaggle supplies torch/torchvision. Save actual GPU environment after training.
+ultralytics==8.4.236
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+Pillow>=10
+PyYAML>=6.0
+opencv-python>=4.8
+onnx>=1.14
+onnxruntime>=1.17

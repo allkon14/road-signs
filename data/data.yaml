@@ -1,0 +1,8 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: pedestrian_crossing
+  1: priority_road
+  2: give_way
+  3: speed_limit

@@ -1,0 +1,23 @@
+# Local environment and runtime caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.mplconfig/
+.env
+.env.*
+kaggle.json
+Thumbs.db
+.DS_Store
+/work/
+/runs/
+*.cache
+*.zip
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.webm
+# Final model files are part of this submission.
+!weights/best.pt
+!weights/best_640.onnx

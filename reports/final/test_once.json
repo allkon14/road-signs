@@ -1,0 +1,34 @@
+{
+  "signature": "b226bc2dce5433d52b0bec0a39ab2ad7045a3181d97735fda87d54d0d01648bb",
+  "status": "complete",
+  "sealed": {
+    "dataset_fingerprint": "0044ff59317e20b1bac456c711b9a42cce1dd5c7a5ab3cff75f716e78556f32b",
+    "weights_sha256": "a314d45e2dce0f8bb387eb641ea504cd2b0fddf64199bdf2589e6a7b17c5bf25",
+    "run_id": "ladder_4_cosine_lr",
+    "imgsz": 1024,
+    "confidence": 0.6656656656656657,
+    "nms_iou": 0.7
+  },
+  "evaluation": {
+    "mAP50": 0.6625924518684607,
+    "mAP50_95": 0.4588283374790265,
+    "precision_ultralytics_maxF1": 0.9284595256198074,
+    "recall_ultralytics_maxF1": 0.5774999818624856,
+    "split": "test",
+    "directory": "/kaggle/working/hw2_learning/final/test_metrics",
+    "weights": "/kaggle/working/hw2_learning/runs/ladder_4_cosine_lr/weights/best.pt",
+    "weights_sha256": "a314d45e2dce0f8bb387eb641ea504cd2b0fddf64199bdf2589e6a7b17c5bf25",
+    "imgsz": 1024,
+    "batch": 8,
+    "candidate_confidence_floor": 0.001,
+    "nms_iou": 0.7,
+    "speed_ms": {
+      "preprocess": 1.5748867626979965,
+      "inference": 9.871363364401091,
+      "loss": 0.0015586355695662768,
+      "postprocess": 0.7733960254172725
+    },
+    "operating_confidence": null,
+    "threshold_method": "not selected on test"
+  }
+}
