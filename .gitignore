@@ -21,3 +21,4 @@ Thumbs.db
 # Final model files are part of this submission.
 !weights/best.pt
 !weights/best_640.onnx
+!demo/road-signs.mp4
